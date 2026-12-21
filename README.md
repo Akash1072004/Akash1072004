@@ -63,11 +63,46 @@ I enjoy transforming complex ideas into efficient, real-world applications while
 
 ## 🚀 Featured Projects
 
-<table> <tr>
+<table>
+<tr>
+
+<!-- HACKFEST 3.0 -->
+<td width="50%" valign="top">
+  <h3>🏆 HackFest 3.0 — Hackathon Management Platform</h3>
+
+  <p>
+    A full-stack hackathon management platform built to streamline
+    hackathon operations, registrations, team management, and
+    competition administration. Served approximately
+    <b>500 users during the hackathon.</b>
+  </p>
+
+  <p>
+    <b>Tech Stack:</b>
+    <code>React 19</code>
+    <code>Vite 8</code>
+    <code>React Router v7</code>
+    <code>Supabase</code>
+    <code>PostgreSQL</code>
+  </p>
+
+  <ul>
+    <li>Complete participant registration and team management system.</li>
+    <li>Role-based authentication and access control.</li>
+    <li>Competition management and centralized admin dashboard.</li>
+    <li>Excel and PDF data export for administrative operations.</li>
+    <li>Responsive UI with Marvel-inspired 3D visual elements.</li>
+    <li>Supabase-powered database, authentication, and backend operations.</li>
+  </ul>
+
+  <a href="https://recbincubation.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Website-0055FF?style=flat-square&logo=googlechrome&logoColor=white"/>
+  </a>
+</td>
 
 <!-- MOCKMATE -->
 <td width="50%" valign="top">
-  <h3> 💻MockMate — AI & Peer-to-Peer Interview Platform</h3>
+  <h3>💻 MockMate — AI & Peer-to-Peer Interview Platform</h3>
 
   <p>
     A full-stack technical interview platform combining
@@ -103,6 +138,10 @@ I enjoy transforming complex ideas into efficient, real-world applications while
     <img src="https://img.shields.io/badge/Live_Demo-0055FF?style=flat-square&logo=vercel"/>
   </a>
 </td>
+
+</tr>
+
+<tr>
 
 <!-- AI CODE VISUALIZER -->
 <td width="50%" valign="top">
@@ -141,10 +180,6 @@ I enjoy transforming complex ideas into efficient, real-world applications while
   </a>
 </td>
 
-</tr>
-
-<tr>
-
 <!-- SMART DRAINAGE -->
 <td width="50%" valign="top">
   <h3>🌊 Smart Drainage & Flood Prevention</h3>
@@ -174,13 +209,17 @@ I enjoy transforming complex ideas into efficient, real-world applications while
   </a>
 </td>
 
+</tr>
+
+<tr>
+
 <!-- AMAZON UI -->
 <td width="50%" valign="top">
   <h3>🛒 Amazon UI Clone</h3>
 
   <p>
     A pixel-perfect and responsive recreation of the Amazon
-    homepage demonstrating strong frontend development,
+    homepage demonstrating frontend development,
     layout architecture, and responsive design skills.
   </p>
 
@@ -202,7 +241,8 @@ I enjoy transforming complex ideas into efficient, real-world applications while
   </a>
 </td>
 
-</tr> </table>
+</tr>
+</table>
 
 ---
 
@@ -216,7 +256,7 @@ Recruiters at top engineering companies value strong algorithmic thinking. Here 
 | :--- | :--- | :--- |
 | **800+** Total DSA Problems Solved | **LeetCode:** 1882 Max Rating | 🥇 **Winner** - Arjuna 2.0 (NIT Agartala, 2025) |
 | **600+** LeetCode Problems Solved | **Codeforces:** 1246 Max Rating | 🥈 **Finalist** - MumbaiHack 2.0 (Top 500/3500) |
-| **150+** Codeforces Problems Solved | **CodeChef:** 1488 Max Rating | Organized **HackFest 2.0** at REC Banda |
+| **150+** Codeforces Problems Solved | **CodeChef:** 1488 Max Rating | Organized **HackFest 3.0** at REC Banda |
 
 </div>
 
